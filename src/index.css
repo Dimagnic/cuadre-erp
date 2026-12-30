@@ -1,0 +1,20 @@
+:root { font-family: system-ui, sans-serif; background: #f4f4f5; color: #17181b; }
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h1 small { font-size: 14px; color: #b3141c; }
+h2 { font-size: 18px; margin-top: 0; }
+.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.tarjeta { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; min-width: 0; }
+.acceso { max-width: 340px; margin: 40px auto; }
+label { display: block; margin: 12px 0; }
+input, select { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; font: inherit; }
+button { background: #c4151c; color: #fff; border: 0; border-radius: 8px; padding: 12px 20px; font: inherit; cursor: pointer; margin-bottom: 16px; }
+button:disabled { opacity: .4; cursor: not-allowed; }
+button.secundario { background: #17181b; }
+.totales { display: flex; flex-wrap: wrap; gap: 32px; }
+.totales strong { display: block; font-size: 24px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e4e4e7; }
+.error { color: #b3141c; }
