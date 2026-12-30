@@ -94,7 +94,7 @@ export default function App() {
                 </>
               )}
               {resultado.sobrantes.length > 0 && (
-                <p>En el destino hay {resultado.sobrantes.length} filas que no salieron del ERP: {resultado.sobrantes.slice(0, 20).map((s) => s.clave).join(', ')}{resultado.sobrantes.length > 20 && '…'}</p>
+                <p>Filas del destino que no salieron del ERP ({resultado.sobrantes.length}): {resultado.sobrantes.slice(0, 20).map((s) => s.clave).join(', ')}{resultado.sobrantes.length > 20 && '…'}</p>
               )}
             </section>
           )}
